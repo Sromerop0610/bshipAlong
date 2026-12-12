@@ -69,3 +69,8 @@ No hay credenciales por defecto y no se eleva una cuenta ya existente.
 La suite habitual usa H2. Si pruebas la API desde un cliente web local,
 el origen CORS permitido es `http://localhost:5173`; puedes cambiarlo con
 `APP_CORS_ALLOWEDORIGIN`.
+
+## Informe de la práctica de autorización
+
+La ejecución local, las evidencias de los controles y el análisis del código
+están recogidos en [el informe de autorización](docs/informe-practica-autorizacion.md).
